@@ -1,6 +1,6 @@
-streamlit>=1.40.0
-google-genai>=1.0.0
-plotly>=5.22.0
-pandas>=2.2.0
-python-dotenv>=1.0.0
-streamlit-option-menu>=0.3.12
+streamlit==1.66.1
+google-genai==2.34.0
+plotly==7.1.0
+pandas==3.1.0
+python-dotenv==1.2.4
+streamlit-option-menu==0.4.0
